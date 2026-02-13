@@ -12,8 +12,6 @@ public class Main {
             System.out.println("================MENU================");
             System.out.println("1.Introducir una pagina");
             System.out.println("2.Mostrar visita por pagina");
-            System.out.println("3.Salir");
-            System.out.println("Elige una opcion: ");
 
             opcion = teclado.nextInt();
             teclado.nextLine();
@@ -40,10 +38,7 @@ public class Main {
                             }
                         }
                         break;
-
-                case 3:
-                    System.out.println("Salir");
-                    break;
+                        
 
                 default:
                     System.out.println("opcion no valida");
